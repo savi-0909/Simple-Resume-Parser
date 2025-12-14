@@ -1,0 +1,4 @@
+Name: Savitha Rajaram
+Email: savitha@gmail.com
+Skills: Python, Java, HTML, CSS, SQL
+Education: B.Tech Computer Science
